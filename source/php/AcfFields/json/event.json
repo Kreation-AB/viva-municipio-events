@@ -1,0 +1,326 @@
+[
+    {
+        "key": "group_viva_event",
+        "title": "Event (CBIS)",
+        "fields": [
+            {
+                "key": "field_viva_event_notice",
+                "label": "Imported from CBIS",
+                "name": "",
+                "type": "message",
+                "message": "This event is imported from CBIS. Changes made here are overwritten at the next import – edit the event in CBIS instead.",
+                "new_lines": "wpautop",
+                "esc_html": 0
+            },
+            {
+                "key": "field_viva_event_cbis_id",
+                "label": "CBIS id",
+                "name": "cbis_id",
+                "type": "text",
+                "readonly": 1,
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_price",
+                "label": "Price",
+                "name": "price",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_introduction",
+                "label": "Introduction",
+                "name": "introduction",
+                "type": "textarea",
+                "rows": 3,
+                "new_lines": ""
+            },
+            {
+                "key": "field_viva_event_occasions",
+                "label": "Occasions",
+                "name": "occasions",
+                "type": "repeater",
+                "layout": "table",
+                "button_label": "Add occasion",
+                "sub_fields": [
+                    {
+                        "key": "field_viva_event_occasion_start",
+                        "label": "Start",
+                        "name": "start",
+                        "type": "date_time_picker",
+                        "display_format": "Y-m-d H:i",
+                        "return_format": "Y-m-d H:i:s",
+                        "first_day": 1
+                    },
+                    {
+                        "key": "field_viva_event_occasion_end",
+                        "label": "End",
+                        "name": "end",
+                        "type": "date_time_picker",
+                        "display_format": "Y-m-d H:i",
+                        "return_format": "Y-m-d H:i:s",
+                        "first_day": 1
+                    }
+                ]
+            },
+            {
+                "key": "field_viva_event_contact_person",
+                "label": "Contact person",
+                "name": "contact_person",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_phone",
+                "label": "Phone",
+                "name": "phone",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_email",
+                "label": "Email",
+                "name": "email",
+                "type": "email",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_website",
+                "label": "Website",
+                "name": "website",
+                "type": "url",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_accessibility",
+                "label": "Accessibility",
+                "name": "accessibility",
+                "type": "repeater",
+                "layout": "table",
+                "button_label": "Add feature",
+                "sub_fields": [
+                    {
+                        "key": "field_viva_event_accessibility_feature",
+                        "label": "Feature",
+                        "name": "feature",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_viva_event_latitude",
+                "label": "Latitude",
+                "name": "latitude",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_longitude",
+                "label": "Longitude",
+                "name": "longitude",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_price_from",
+                "label": "Price from",
+                "name": "price_from",
+                "type": "text",
+                "wrapper": {
+                    "width": "25",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_currency",
+                "label": "Currency",
+                "name": "currency",
+                "type": "text",
+                "wrapper": {
+                    "width": "25",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_age_limit",
+                "label": "Age limit",
+                "name": "age_limit",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_booking_link",
+                "label": "Booking link",
+                "name": "booking_link",
+                "type": "url",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_booking_phone",
+                "label": "Booking phone",
+                "name": "booking_phone",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_event_link",
+                "label": "Event link",
+                "name": "event_link",
+                "type": "url",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_youtube",
+                "label": "YouTube link",
+                "name": "youtube",
+                "type": "url",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_organizer",
+                "label": "Organizer",
+                "name": "organizer",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_co_organizer",
+                "label": "Co-organizer",
+                "name": "co_organizer",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_place_name",
+                "label": "Venue",
+                "name": "place_name",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_street_address",
+                "label": "Street address",
+                "name": "street_address",
+                "type": "text",
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_postal_code",
+                "label": "Postal code",
+                "name": "postal_code",
+                "type": "text",
+                "wrapper": {
+                    "width": "25",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_city",
+                "label": "City",
+                "name": "city",
+                "type": "text",
+                "wrapper": {
+                    "width": "25",
+                    "class": "",
+                    "id": ""
+                }
+            },
+            {
+                "key": "field_viva_event_note",
+                "label": "Note",
+                "name": "note",
+                "type": "textarea",
+                "rows": 3,
+                "new_lines": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "viva_event"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "key": "group_viva_events_settings",
+        "title": "CBIS import",
+        "fields": [
+            {
+                "key": "field_viva_events_api_url",
+                "label": "API url",
+                "name": "viva_events_api_url",
+                "type": "url",
+                "instructions": "Url for the CBIS product search. Leave empty to use the default.",
+                "placeholder": "https://cbis-rest-api.citybreak.com/v1/api/product/"
+            },
+            {
+                "key": "field_viva_events_api_key",
+                "label": "API key",
+                "name": "viva_events_api_key",
+                "type": "password",
+                "instructions": "Sent as the ApiKey header. Can also be set with the constant VIVA_EVENTS_API_KEY in wp-config.php."
+            },
+            {
+                "key": "field_viva_events_categories",
+                "label": "Categories",
+                "name": "viva_events_categories",
+                "type": "checkbox",
+                "instructions": "Events in the selected CBIS categories are imported. Sub categories below a selected category become event categories in WordPress.",
+                "choices": [],
+                "layout": "vertical",
+                "return_format": "value",
+                "allow_custom": 0,
+                "toggle": 0
+            },
+            {
+                "key": "field_viva_events_categories_manual",
+                "label": "Additional category ids",
+                "name": "viva_events_categories_manual",
+                "type": "text",
+                "instructions": "Optional. Comma separated CBIS category ids, e.g. 20491."
+            },
+            {
+                "key": "field_viva_events_status",
+                "label": "Import",
+                "name": "",
+                "type": "message",
+                "message": "",
+                "new_lines": "",
+                "esc_html": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "options_page",
+                    "operator": "==",
+                    "value": "viva-events-settings"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

@@ -1,0 +1,508 @@
+# Copyright (C) 2026 Magnus Andersson
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Project-Id-Version: Viva Events 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/local_viva-"
+"events\n"
+"POT-Creation-Date: 2026-11-30T14:40:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: viva-events\n"
+
+#. Plugin Name of the plugin
+#: viva-events.php
+msgid "Viva Events"
+msgstr "Viva Events"
+
+#. Description of the plugin
+#: viva-events.php
+msgid ""
+"Imports events from CBIS (Citybreak) into the post type viva_event and "
+"renders them with Municipio Blade views."
+msgstr ""
+"Importerar evenemang från CBIS (Citybreak) till posttypen viva_event och "
+"visar dem med Municipios Blade-mallar."
+
+#. Author of the plugin
+#: viva-events.php
+msgid "Magnus Andersson"
+msgstr ""
+
+#. Author URI of the plugin
+#: viva-events.php
+msgid "https://vivamedia.se"
+msgstr ""
+
+#: source/php/AcfFields/php/event.php:6
+msgid "Event (CBIS)"
+msgstr "Evenemang (CBIS)"
+
+#: source/php/AcfFields/php/event.php:10
+msgid "Imported from CBIS"
+msgstr "Importerat från CBIS"
+
+#: source/php/AcfFields/php/event.php:13
+msgid ""
+"This event is imported from CBIS. Changes made here are overwritten at the "
+"next import – edit the event in CBIS instead."
+msgstr ""
+"Evenemanget är importerat från CBIS. Ändringar här skrivs över vid nästa "
+"import – ändra evenemanget i CBIS i stället."
+
+#: source/php/AcfFields/php/event.php:19
+msgid "CBIS id"
+msgstr "CBIS-id"
+
+#: source/php/AcfFields/php/event.php:31
+msgid "Price"
+msgstr "Pris"
+
+#: source/php/AcfFields/php/event.php:42
+msgid "Introduction"
+msgstr "Ingress"
+
+#: source/php/AcfFields/php/event.php:50
+msgid "Occasions"
+msgstr "Tillfällen"
+
+#: source/php/AcfFields/php/event.php:54
+msgid "Add occasion"
+msgstr "Lägg till tillfälle"
+
+#: source/php/AcfFields/php/event.php:58
+msgid "Start"
+msgstr "Start"
+
+#: source/php/AcfFields/php/event.php:67
+msgid "End"
+msgstr "Slut"
+
+#: source/php/AcfFields/php/event.php:78
+msgid "Contact person"
+msgstr "Kontaktperson"
+
+#: source/php/AcfFields/php/event.php:89
+msgid "Phone"
+msgstr "Telefon"
+
+#: source/php/AcfFields/php/event.php:100
+msgid "Email"
+msgstr "E-post"
+
+#: source/php/AcfFields/php/event.php:111
+msgid "Website"
+msgstr "Webbplats"
+
+#: source/php/AcfFields/php/event.php:122 source/php/Controller.php:55
+msgid "Accessibility"
+msgstr "Tillgänglighet"
+
+#: source/php/AcfFields/php/event.php:126
+msgid "Add feature"
+msgstr "Lägg till"
+
+#: source/php/AcfFields/php/event.php:130
+msgid "Feature"
+msgstr "Egenskap"
+
+#: source/php/AcfFields/php/event.php:138
+msgid "Latitude"
+msgstr "Latitud"
+
+#: source/php/AcfFields/php/event.php:149
+msgid "Longitude"
+msgstr "Longitud"
+
+#: source/php/AcfFields/php/event.php:160
+msgid "Price from"
+msgstr "Pris från"
+
+#: source/php/AcfFields/php/event.php:171
+msgid "Currency"
+msgstr "Valuta"
+
+#: source/php/AcfFields/php/event.php:182
+msgid "Age limit"
+msgstr "Åldersgräns"
+
+#: source/php/AcfFields/php/event.php:193
+msgid "Booking link"
+msgstr "Bokningslänk"
+
+#: source/php/AcfFields/php/event.php:204
+msgid "Booking phone"
+msgstr "Telefon bokning"
+
+#: source/php/AcfFields/php/event.php:215
+msgid "Event link"
+msgstr "Evenemangslänk"
+
+#: source/php/AcfFields/php/event.php:226
+msgid "YouTube link"
+msgstr "YouTube-länk"
+
+#: source/php/AcfFields/php/event.php:237 source/php/Controller.php:49
+msgid "Organizer"
+msgstr "Arrangör"
+
+#: source/php/AcfFields/php/event.php:248 source/php/Controller.php:50
+msgid "Co-organizer"
+msgstr "Medarrangör"
+
+#: source/php/AcfFields/php/event.php:259
+msgid "Venue"
+msgstr "Plats"
+
+#: source/php/AcfFields/php/event.php:270
+msgid "Street address"
+msgstr "Gatuadress"
+
+#: source/php/AcfFields/php/event.php:281
+msgid "Postal code"
+msgstr "Postnummer"
+
+#: source/php/AcfFields/php/event.php:292
+msgid "City"
+msgstr "Ort"
+
+#: source/php/AcfFields/php/event.php:303
+msgid "Note"
+msgstr "Notering"
+
+#: source/php/AcfFields/php/settings.php:6
+msgid "CBIS import"
+msgstr "CBIS-import"
+
+#: source/php/AcfFields/php/settings.php:10
+msgid "API url"
+msgstr "API-url"
+
+#: source/php/AcfFields/php/settings.php:13
+msgid "Url for the CBIS product search. Leave empty to use the default."
+msgstr "Url till CBIS produktsökning. Lämna tomt för standardadressen."
+
+#: source/php/AcfFields/php/settings.php:18
+msgid "API key"
+msgstr "API-nyckel"
+
+#: source/php/AcfFields/php/settings.php:21
+msgid ""
+"Sent as the ApiKey header. Can also be set with the constant "
+"VIVA_EVENTS_API_KEY in wp-config.php."
+msgstr ""
+"Skickas i headern ApiKey. Kan även anges med konstanten VIVA_EVENTS_API_KEY "
+"i wp-config.php."
+
+#: source/php/AcfFields/php/settings.php:25
+msgid "Categories"
+msgstr "Kategorier"
+
+#: source/php/AcfFields/php/settings.php:28
+msgid ""
+"Events in the selected CBIS categories are imported. Sub categories below a "
+"selected category become event categories in WordPress."
+msgstr ""
+"Evenemang i de valda CBIS-kategorierna importeras. Underkategorier till en "
+"vald kategori blir evenemangskategorier i WordPress."
+
+#: source/php/AcfFields/php/settings.php:37
+msgid "Additional category ids"
+msgstr "Fler kategori-id"
+
+#: source/php/AcfFields/php/settings.php:40
+msgid "Optional. Comma separated CBIS category ids, e.g. 20491."
+msgstr "Valfritt. Kommaseparerade CBIS-kategori-id, t.ex. 20491."
+
+#: source/php/AcfFields/php/settings.php:44
+msgid "Import"
+msgstr "Import"
+
+#: source/php/Admin/Settings.php:63
+msgid "Event settings"
+msgstr "Inställningar för evenemang"
+
+#: source/php/Admin/Settings.php:64
+msgid "Settings"
+msgstr "Inställningar"
+
+#: source/php/Admin/Settings.php:87
+#, php-format
+msgid ""
+"The category list could not be loaded from CBIS (%s). Enter category ids "
+"manually below."
+msgstr ""
+"Kategorilistan kunde inte hämtas från CBIS (%s). Ange kategori-id manuellt "
+"nedan."
+
+#: source/php/Admin/Settings.php:119
+msgid "Saved – leave empty to keep the current key"
+msgstr "Sparad – lämna tomt för att behålla nuvarande nyckel"
+
+#: source/php/Admin/Settings.php:164
+msgid "Import now"
+msgstr "Importera nu"
+
+#: source/php/Admin/Settings.php:166
+msgid "Test connection"
+msgstr "Testa anslutning"
+
+#: source/php/Admin/Settings.php:168
+msgid "Refresh categories"
+msgstr "Uppdatera kategorier"
+
+#: source/php/Admin/Settings.php:173
+#, php-format
+msgid "Next scheduled import: %s"
+msgstr "Nästa schemalagda import: %s"
+
+#: source/php/Admin/Settings.php:197
+#, php-format
+msgid ""
+"Import finished: %1$d created, %2$d updated, %3$d unchanged, %4$d "
+"unpublished, %5$d skipped (no upcoming dates)."
+msgstr "Importen är klar: %1$d skapade, %2$d uppdaterade, %3$d oförändrade, %4$d avpublicerade, %5$d hoppades över (saknar kommande datum)."
+
+#: source/php/Admin/Settings.php:204
+msgid "Import failed:"
+msgstr "Importen misslyckades:"
+
+#: source/php/Admin/Settings.php:221
+msgid "Connection failed:"
+msgstr "Anslutningen misslyckades:"
+
+#: source/php/Admin/Settings.php:225
+#, php-format
+msgid "Connection OK. CBIS returned %d events for the selected categories."
+msgstr ""
+"Anslutningen fungerar. CBIS returnerade %d evenemang för valda kategorier."
+
+#: source/php/Admin/Settings.php:243
+msgid "Could not load categories:"
+msgstr "Kunde inte hämta kategorier:"
+
+#: source/php/Admin/Settings.php:246
+msgid "The category list has been refreshed."
+msgstr "Kategorilistan har uppdaterats."
+
+#: source/php/Admin/Settings.php:329
+msgid "No import has run yet."
+msgstr "Ingen import har körts ännu."
+
+#: source/php/Admin/Settings.php:332
+msgid "Last import"
+msgstr "Senaste import"
+
+#: source/php/Admin/Settings.php:333
+msgid "Time:"
+msgstr "Tid:"
+
+#: source/php/Admin/Settings.php:334
+msgid "Status:"
+msgstr "Status:"
+
+#: source/php/Admin/Settings.php:334
+msgid "OK"
+msgstr "OK"
+
+#: source/php/Admin/Settings.php:334
+msgid "Failed"
+msgstr "Misslyckades"
+
+#: source/php/Admin/Settings.php:336
+#, php-format
+msgid ""
+"%1$d events in CBIS – %2$d created, %3$d updated, %4$d unchanged, %5$d "
+"unpublished, %6$d skipped (no upcoming dates)"
+msgstr "%1$d evenemang i CBIS – %2$d skapade, %3$d uppdaterade, %4$d oförändrade, %5$d avpublicerade, %6$d hoppades över (saknar kommande datum)"
+
+#: source/php/Admin/Settings.php:346
+msgid "Errors:"
+msgstr "Fel:"
+
+#: source/php/Admin/Settings.php:367
+#, php-format
+msgid "Set by the constant %s in wp-config.php."
+msgstr "Anges med konstanten %s i wp-config.php."
+
+#: source/php/Admin/Settings.php:390
+msgid "You are not allowed to do this."
+msgstr "Du har inte behörighet att göra detta."
+
+#: source/php/Api/Client.php:66
+msgid "The CBIS response did not contain any result list."
+msgstr "Svaret från CBIS innehöll ingen resultatlista."
+
+#: source/php/Api/Client.php:95
+msgid "No CBIS API key has been configured."
+msgstr "Ingen API-nyckel för CBIS är angiven."
+
+#: source/php/Api/Client.php:99
+msgid "The CBIS API url is not valid."
+msgstr "API-url till CBIS är inte giltig."
+
+#: source/php/Api/Client.php:128
+#, php-format
+msgid "CBIS responded with HTTP status %d."
+msgstr "CBIS svarade med HTTP-status %d."
+
+#: source/php/Api/Client.php:135
+msgid "The CBIS response could not be decoded."
+msgstr "Svaret från CBIS kunde inte tolkas."
+
+#: source/php/App.php:22
+msgid "Events"
+msgstr "Evenemang"
+
+#: source/php/App.php:23
+msgid "Event"
+msgstr "evenemang"
+
+#: source/php/App.php:26
+msgid "Events imported from CBIS"
+msgstr "Evenemang importerade från CBIS"
+
+#: source/php/App.php:45
+msgid "Next date"
+msgstr "Nästa datum"
+
+#: source/php/App.php:51
+msgid "Event categories"
+msgstr "Evenemangskategorier"
+
+#: source/php/App.php:52
+msgid "Event category"
+msgstr "evenemangskategori"
+
+#: source/php/Controller.php:40
+msgid "Date and time"
+msgstr "Datum och tid"
+
+#: source/php/Controller.php:41
+msgid "More dates"
+msgstr "Fler datum"
+
+#: source/php/Controller.php:42
+msgid "Price and tickets"
+msgstr "Pris och biljetter"
+
+#. translators: %s: lowest price, e.g. "470 kr"
+#: source/php/Controller.php:44
+#, php-format
+msgid "From %s"
+msgstr "Från %s"
+
+#. translators: %s: minimum age
+#: source/php/Controller.php:46
+#, php-format
+msgid "Age limit: %s years"
+msgstr "Åldersgräns: %s år"
+
+#: source/php/Controller.php:47
+msgid "Book tickets"
+msgstr "Boka biljetter"
+
+#: source/php/Controller.php:48
+msgid "Booking:"
+msgstr "Bokning:"
+
+#: source/php/Controller.php:51
+msgid "More about the event"
+msgstr "Mer om evenemanget"
+
+#: source/php/Controller.php:52
+msgid "Watch video"
+msgstr "Se video"
+
+#: source/php/Controller.php:53
+msgid "Contact"
+msgstr "Kontakt"
+
+#: source/php/Controller.php:54
+msgid "Location"
+msgstr "Plats"
+
+#: source/php/Controller.php:56
+msgid "Visit website"
+msgstr "Besök webbplats"
+
+#: source/php/Controller.php:57
+msgid "This event has already taken place."
+msgstr "Evenemanget har redan ägt rum."
+
+#: source/php/Cron/Import.php:102
+msgid "An import is already running."
+msgstr "En import pågår redan."
+
+#: source/php/Cron/Import.php:134
+msgid "No CBIS categories are selected."
+msgstr "Inga CBIS-kategorier är valda."
+
+#: source/php/Entity/PostType.php:55 source/php/Entity/PostType.php:56
+#: source/php/Entity/Taxonomy.php:56
+#, php-format
+msgid "Add new %s"
+msgstr "Lägg till %s"
+
+#: source/php/Entity/PostType.php:57 source/php/Entity/Taxonomy.php:54
+#, php-format
+msgid "Edit %s"
+msgstr "Redigera %s"
+
+#: source/php/Entity/PostType.php:58
+#, php-format
+msgid "New %s"
+msgstr "Nytt %s"
+
+#: source/php/Entity/PostType.php:59
+#, php-format
+msgid "View %s"
+msgstr "Visa %s"
+
+#: source/php/Entity/PostType.php:60 source/php/Entity/Taxonomy.php:50
+#, php-format
+msgid "Search %s"
+msgstr "Sök %s"
+
+#: source/php/Entity/PostType.php:61
+#, php-format
+msgid "No %s found"
+msgstr "Inga %s hittades"
+
+#: source/php/Entity/PostType.php:62
+#, php-format
+msgid "No %s found in trash"
+msgstr "Inga %s i papperskorgen"
+
+#: source/php/Entity/Taxonomy.php:51
+#, php-format
+msgid "All %s"
+msgstr "Alla %s"
+
+#: source/php/Entity/Taxonomy.php:52 source/php/Entity/Taxonomy.php:53
+#, php-format
+msgid "Parent %s"
+msgstr "Överordnad %s"
+
+#: source/php/Entity/Taxonomy.php:55
+#, php-format
+msgid "Update %s"
+msgstr "Uppdatera %s"
+
+#: source/php/Entity/Taxonomy.php:57
+#, php-format
+msgid "New %s name"
+msgstr "Namn på ny %s"
+
+#: source/php/Helper/Image.php:88
+#, php-format
+msgid "Unsupported image type: %s"
+msgstr "Bildformatet stöds inte: %s"
+
+#, php-format
