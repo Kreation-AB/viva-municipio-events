@@ -7,16 +7,6 @@
 
     {!! $post->getContent() !!}
 
-    @if(!empty($vivaEvent['note']))
-        @notice([
-            'type' => 'info',
-            'message' => ['text' => $vivaEvent['note']],
-            'icon' => ['icon' => 'info'],
-            'classList' => ['u-margin__top--4']
-        ])
-        @endnotice
-    @endif
-
     @if(!empty($vivaEvent['youtube']))
         @button([
             'href' => $vivaEvent['youtube'],
