@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Viva Events 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/local_viva-"
 "events\n"
-"POT-Creation-Date: 2026-11-30T14:40:12+00:00\n"
+"POT-Creation-Date: 2026-12-03T08:20:30+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -267,7 +267,9 @@ msgstr "Nästa schemalagda import: %s"
 msgid ""
 "Import finished: %1$d created, %2$d updated, %3$d unchanged, %4$d "
 "unpublished, %5$d skipped (no upcoming dates)."
-msgstr "Importen är klar: %1$d skapade, %2$d uppdaterade, %3$d oförändrade, %4$d avpublicerade, %5$d hoppades över (saknar kommande datum)."
+msgstr ""
+"Importen är klar: %1$d skapade, %2$d uppdaterade, %3$d oförändrade, %4$d "
+"avpublicerade, %5$d hoppades över (saknar kommande datum)."
 
 #: source/php/Admin/Settings.php:204
 msgid "Import failed:"
@@ -320,7 +322,9 @@ msgstr "Misslyckades"
 msgid ""
 "%1$d events in CBIS – %2$d created, %3$d updated, %4$d unchanged, %5$d "
 "unpublished, %6$d skipped (no upcoming dates)"
-msgstr "%1$d evenemang i CBIS – %2$d skapade, %3$d uppdaterade, %4$d oförändrade, %5$d avpublicerade, %6$d hoppades över (saknar kommande datum)"
+msgstr ""
+"%1$d evenemang i CBIS – %2$d skapade, %3$d uppdaterade, %4$d oförändrade, "
+"%5$d avpublicerade, %6$d hoppades över (saknar kommande datum)"
 
 #: source/php/Admin/Settings.php:346
 msgid "Errors:"
@@ -500,9 +504,11 @@ msgstr "Uppdatera %s"
 msgid "New %s name"
 msgstr "Namn på ny %s"
 
+#: source/php/Helper/EventData.php:120
+msgid "More dates available"
+msgstr "Finns fler tillfällen"
+
 #: source/php/Helper/Image.php:88
 #, php-format
 msgid "Unsupported image type: %s"
 msgstr "Bildformatet stöds inte: %s"
-
-#, php-format

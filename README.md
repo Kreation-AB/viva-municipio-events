@@ -55,6 +55,14 @@ Alternativt utan att röra pluginets klasser: filtret `VivaEvents/Api/Mapper/eve
 **Ändra singelsidans layout**: `views/single-viva_event.blade.php` och partials. Data finns i `$vivaEvent`
 (se `Helper/EventData::get()`), etiketter i `$vivaEventLang` (`Controller.php`).
 
+**Ändra arkivkortet**: `views/partials/viva-event/archive-card.blade.php` (kortet i evenemangsarkivet, med
+badgen "Finns fler tillfällen" när evenemanget har fler än ett kommande tillfälle). Det ersätter Municipios
+PostsList-kort via `views/post/card.blade.php`, som bara aktiveras på evenemangsarkivet/kategorisidor och vid
+asynkron laddning av arkivet (REST `municipio/v1/posts-list/render`). Andra posttyper får
+`partials/viva-event/default-card.blade.php` – en kopia av Municipios kort som behöver hållas i synk vid
+uppdatering av temat. Obs: Municipio prependar vyvägarna en i taget, så den *sista* vägen i
+`Municipio/viewPaths` vinner – därför läggs pluginets väg till efter PostsList (se `App.php`).
+
 **Ändra översättningar**: redigera `languages/viva-events-sv_SE.po` och kör
 `msgfmt -o languages/viva-events-sv_SE.mo languages/viva-events-sv_SE.po`.
 Nya strängar: `wp i18n make-pot . languages/viva-events.pot --domain=viva-events --exclude=views`.

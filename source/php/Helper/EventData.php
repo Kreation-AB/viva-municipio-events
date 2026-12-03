@@ -99,6 +99,28 @@ class EventData
     }
 
     /**
+     * Whether the event has more than one occasion (only upcoming occasions are stored, see Import).
+     * Reads the repeater row count directly – cheap enough for archive cards.
+     *
+     * @param int $postId
+     * @return bool
+     */
+    public static function hasMoreOccasions(int $postId): bool
+    {
+        return (int) get_post_meta($postId, 'occasions', true) > 1;
+    }
+
+    /**
+     * Badge label on archive cards for events with several occasions.
+     *
+     * @return string
+     */
+    public static function moreOccasionsLabel(): string
+    {
+        return __('More dates available', 'viva-events');
+    }
+
+    /**
      * Occasions with formatted labels.
      *
      * @param int $postId
@@ -147,10 +169,10 @@ class EventData
     private static function formatDate(int $start, int $end): string
     {
         if (wp_date('Y-m-d', $start) === wp_date('Y-m-d', $end)) {
-            return wp_date('l j F Y', $start);
+            return wp_date('Y-m-d', $start);
         }
 
-        return wp_date('j F', $start) . ' – ' . wp_date('j F Y', $end);
+        return wp_date('Y-m-d', $start) . ' – ' . wp_date('Y-m-d', $end);
     }
 
     /**

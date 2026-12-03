@@ -15,7 +15,7 @@
                 @icon(['icon' => 'calendar_month', 'size' => 'lg'])
                 @endicon
                 @typography(['element' => 'span', 'classList' => ['u-bold']])
-                    {{ ucfirst($first['date']) }}, {{ $first['time'] }}
+                    {{ ucfirst($first['date']) }} {{ $first['time'] }}
                 @endtypography
             @endtypography
 
@@ -26,7 +26,7 @@
                             @foreach($more as $occasion)
                                 @collection__item([])
                                     @typography(['element' => 'span'])
-                                        {{ ucfirst($occasion['date']) }}, {{ $occasion['time'] }}
+                                        {{ ucfirst($occasion['date']) }} {{ $occasion['time'] }}
                                     @endtypography
                                 @endcollection__item
                             @endforeach
