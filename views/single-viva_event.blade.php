@@ -1,4 +1,4 @@
-extends('templates.single')
+@extends('templates.single')
 
 @section('sidebar-left')
 @stop
