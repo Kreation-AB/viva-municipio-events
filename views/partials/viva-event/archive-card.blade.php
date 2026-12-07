@@ -26,10 +26,9 @@
         @slot('belowContent')
             {{-- Same look as the "more occasions" badge in Municipio's schema event card --}}
             @element([
-                'classList' => ['u-margin__top--2', 'u-padding__x--1', 'u-border--1'],
-                'attributeList' => ['style' => 'border-radius: 8px; display: inline-block;']
+                'classList' => ['u-margin__top--2'],
             ])
-                @typography(['element' => 'span', 'variant' => 'meta'])
+                @typography(['element' => 'span', 'variant' => 'meta', 'classList' => ['more-occasions', 'u-color--primary', 'u-padding__x--1', 'u-padding__y--05', 'u-border--1', 'u-border-color--primary']])
                     {{ \VivaEvents\Helper\EventData::moreOccasionsLabel() }}
                 @endtypography
             @endelement
